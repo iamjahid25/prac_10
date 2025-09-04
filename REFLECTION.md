@@ -49,7 +49,7 @@ For each one, write a short explanation of what was good about your review.
 ### Explanation
 
 ...
- 
+  
 ## Practicals
 
 ### Regarding the **practical tasks** overall, what would you change if you were in charge of the subject?
