@@ -54,8 +54,8 @@ For each one, write a short explanation of what was good about your review.
 
 ### Regarding the **practical tasks** overall, what would you change if you were in charge of the subject?
 
-...
+Everything was fine to me.
 
 ### What did you do really well for practicals in this subject?
 
-...
+Watch all the tutorial videos every week that's really helped me.
